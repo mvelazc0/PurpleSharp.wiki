@@ -1,3 +1,5 @@
+Note that this demos were part of the initial release of PurpleSharp at Derbycon IX and are not using the latest features. 
+
 ## Demo 1
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=Ts-bNRhaPa4" target="_blank"><img src="http://img.youtube.com/vi/Ts-bNRhaPa4/0.jpg" 
